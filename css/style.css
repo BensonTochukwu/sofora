@@ -1,4 +1,9 @@
 @import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap");
+html {
+  width: 100%;
+  overflow-x: hidden;
+}
+
 body {
   overflow-x: hidden;
   position: relative; }
@@ -115,14 +120,18 @@ a {
     color: rgba(255, 255, 255, 0.5);
     margin-botom: 30px; }
   .hero .hero-img-wrap {
-    position: relative; }
+    position: relative;
+    max-width: 100%;
+    overflow: hidden; }
     .hero .hero-img-wrap img {
-      position: relative;
-      top: 0px;
-      right: 0px;
-      z-index: 2;
-      max-width: 780px;
-      left: -20px; }
+        position: relative;
+        top: 0;
+        right: 0;
+        left: -20px;
+        z-index: 2;
+        width: 100%;
+        max-width: 780px;
+        height: auto; }
       @media (min-width: 768px) {
         .hero .hero-img-wrap img {
           right: 0px;
